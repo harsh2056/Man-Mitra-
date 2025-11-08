@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Activities - Man Mitra</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="activities-container">
+        <header class="activities-header">
+    <a href="dashboard.html" class="back-button">← Back</a>
+    <button id="reset-activities-button" class="reset-button">☀️ Start a New Day</button>
+     <a href="#" id="logout-button" class="logout-button">Logout</a>
+</header>
+        <main>
+            <div class="activities-intro">
+                <h1 id="mood-heading">Keep the Good Vibes Going!</h1>
+                <p id="mood-subtitle">Here are a few activities to cherish and enhance your positive mood.</p>
+            </div>
+
+            <div class="activity-grid" id="activity-grid">
+                
+        
+
+            </div>
+        </main>
+    </div>
+<div id="feedback-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal-button">&times;</span>
+            <h2>How was the activity?</h2>
+            <p>Your feedback helps us make Man Mitra better for everyone.</p>
+            <div class="feedback-rating">
+                <span class="rating-emoji" data-rating="1">😞</span>
+                <span class="rating-emoji" data-rating="2">😐</span>
+                <span class="rating-emoji" data-rating="3">🙂</span>
+                <span class="rating-emoji" data-rating="4">😄</span>
+                <span class="rating-emoji" data-rating="5">😍</span>
+            </div>
+            <button id="submit-feedback-button" class="modal-submit-button">Submit Feedback</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

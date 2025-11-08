@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counsellor Dashboard - Man Mitra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="counsellor-dashboard-container">
+        <header class="counsellor-dashboard-header">
+            <h1>Counsellor Dashboard</h1>
+            <p>Welcome, Dr. Sharma</p>
+            <a href="#" id="logout-button" class="logout-button">Logout</a>
+        </header>
+
+        <main>
+            <div class="card">
+                <h3>New Bookings Requiring Confirmation</h3>
+                <p class="card-subtitle">Please confirm these sessions to notify the students.</p>
+                <div id="session-requests-list" class="session-requests-list">
+                    </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="action-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" id="close-action-modal">×</span>
+            <h2 id="modal-title">Confirm Session</h2>
+            <div id="modal-body">
+                </div>
+            <div id="modal-actions" class="modal-actions">
+                <button id="modal-confirm-btn" class="action-button">Send Confirmation</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

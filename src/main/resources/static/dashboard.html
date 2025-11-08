@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Man Mitra</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <img src=" logo.png" alt="Man Mitra Logo" class="logo-small">
+            <a href="#" id="logout-button" class="logout-button">Logout</a>
+            <h2>Hi Sunflower, <span class="welcome-text">glad to see you today!</span></h2>
+        </header>
+
+        <main>
+            <div class="card mood-card">
+                <h3>How are you feeling?</h3>
+                <div class="mood-selector">
+                    <div class="mood-option" data-mood="Happy">
+                        <span class="emoji">😊</span>
+                        <p>Happy</p>
+                    </div>
+                    <div class="mood-option" data-mood="Calm">
+                        <span class="emoji">😌</span>
+                        <p>Calm</p>
+                    </div>
+                    <div class="mood-option" data-mood="Okay">
+                        <span class="emoji">😐</span>
+                        <p>Okay</p>
+                    </div>
+                    <div class="mood-option" data-mood="Sad">
+                        <span class="emoji">😔</span>
+                        <p>Sad</p>
+                    </div>
+                    <div class="mood-option" data-mood="Anxious">
+                        <span class="emoji">😟</span>
+                        <p>Anxious</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card options-card">
+                <h3>Not sure how to feel?</h3>
+                <p class="card-subtitle">That's perfectly okay. Try one of these options.</p>
+                
+                <a href="quiz.html" class="action-button quiz-button">
+                    <span>📝</span> Take a Quick Quiz
+                </a>
+                <a href="chat.html" class="action-button chat-button">
+                    <span>💬</span> Chat with MitraBot
+                </a>
+                 <a href="booking.html" class="action-button booking-button">
+                    <span>🗓️</span> Book a Session
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

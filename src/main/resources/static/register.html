@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Man Mitra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <img src="logo.png" alt="Man Mitra Logo" class="logo">
+        <h1>Create Your Account</h1>
+        
+        <div class="tab-container">
+            <button class="tab-button active" data-form="student-form">As a Student</button>
+            <button class="tab-button" data-form="counsellor-form">As a Counsellor</button>
+        </div>
+
+        <form id="student-form" class="registration-form active">
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" id="student-password" required>
+            <input type="password" placeholder="Confirm Password" id="student-confirm-password" required>
+            <input type="text" id="student-nickname" placeholder="Nickname (will be shown on dashboard)" required>
+            <input type="number" placeholder="Age" required>
+            <input type="text" placeholder="College / School Name" required>
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <form id="counsellor-form" class="registration-form">
+            <input type="email" placeholder="Official Email" required>
+            <input type="text" placeholder="Full Name" required>
+            <input type="password" placeholder="Password" required>
+            <input type="password" placeholder="Confirm Password" required>
+            <input type="text" placeholder="Profession / Specialization (e.g., Clinical Psychologist)" required>
+            <label for="counsellor-degree" class="file-upload-label">Upload Degree/Qualifications:</label>
+            <input type="file" id="counsellor-degree" required>
+            <button type="submit">Submit for Verification</button>
+            <p class="form-note">Your application will be sent to the administration for approval.</p>
+        </form>
+
+        <a href="index.html" class="register-link">Already have an account? Sign In</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

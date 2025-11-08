@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with MitraBot - Man Mitra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="chat-body">
+
+    <div class="chat-window">
+        <header class="chat-header">
+            <a href="dashboard.html" class="back-button-chat">←</a>
+            <img src="logo.png" alt="Logo" class="chat-header-logo">
+            <div class="chat-header-title">
+                <h3>MitraBot</h3>
+                <p>Your friendly companion</p>
+            </div>
+            <a href="#" id="logout-button" class="logout-button">Logout</a>
+        </header>
+        
+        <main id="chat-messages" class="chat-messages">
+            </main>
+
+        <footer class="chat-input-area">
+            <form id="chat-form" class="chat-form">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button type="submit">Send</button>
+            </form>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

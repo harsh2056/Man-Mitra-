@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Quiz - Man Mitra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="quiz-box">
+            <header class="quiz-header">
+                <a href="dashboard.html" class="back-button">← Exit Quiz</a>
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                 <a href="#" id="logout-button" class="logout-button">Logout</a>
+            </header>
+            <main id="quiz-main">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="answer-options" class="answer-options">
+                    </div>
+            </main>
+        </div>
+
+        <div id="results-box" class="card results-box">
+            <div id="results-icon" class="results-icon">🤔</div>
+            <h2 id="results-heading">Calculating your results...</h2>
+            <p id="results-subheading">Based on your answers, it seems you might be feeling a certain way.</p>
+            <a href="activities.html" id="results-button" class="action-button">View Suggested Activities</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

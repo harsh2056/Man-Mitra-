@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session - Man Mitra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="booking-container">
+        <header class="booking-header">
+            <a href="dashboard.html" class="back-button">← Back to Dashboard</a>
+            <h1>Book an Anonymous Session</h1>
+            <a href="#" id="logout-button" class="logout-button">Logout</a>
+        </header>
+        
+        <div id="step1-choice" class="booking-step active">
+            <p class="card-subtitle">Select the type of session that feels most comfortable for you.</p>
+            <div class="session-choice-container">
+                <div class="choice-card" id="choice-virtual">
+                    <div class="card-icon">💻</div><h3>Virtual Session</h3><p>Meet online from a private space. A link will be sent to your email.</p>
+                </div>
+                <div class="choice-card" id="choice-in-person">
+                    <div class="card-icon">🤝</div><h3>In-Person Session</h3><p>Meet face-to-face at the campus wellness department.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="step2-datetime" class="booking-step">
+            <h2 id="datetime-heading">Select a Date & Time</h2>
+            <div class="datetime-picker">
+                <div class="calendar">
+                    <div class="calendar-header"><button id="prev-month">‹</button><h3 id="month-year"></h3><button id="next-month">›</button></div>
+                    <div class="calendar-weekdays"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
+                    <div id="calendar-days" class="calendar-days"></div>
+                </div>
+                <div id="time-slots" class="time-slots">
+                    <p class="time-slots-prompt">Please select a date to see available times.</p>
+                </div>
+            </div>
+            <button id="proceed-to-confirm" class="action-button" disabled>Proceed</button>
+        </div>
+
+        <div id="step3-confirm" class="booking-step">
+            <h2>Confirm Your Booking</h2>
+            <div id="booking-summary" class="booking-summary"></div>
+            <form id="confirm-form" class="confirm-form">
+                <label for="user-email">Enter your email to receive confirmation:</label>
+                <input type="email" id="user-email" placeholder="your.email@example.com" required>
+                <button type="submit" class="action-button">Confirm Booking</button>
+            </form>
+        </div>
+
+        <div id="step4-success" class="booking-step card">
+            <div class="results-icon">🎉</div>
+            <h2>Session Booked!</h2>
+            <p id="success-message"></p>
+            <a href="dashboard.html" class="action-button">Back to Dashboard</a>
+        </div>
+
+        <div class="emergency-info">
+            <p><strong>If you are in immediate crisis, please contact a helpline:</strong></p>
+            <p>KIRAN (Mental Health Rehabilitation Helpline): 1800-599-0019</p>
+            <p>Vandrevala Foundation: 9999666555</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
